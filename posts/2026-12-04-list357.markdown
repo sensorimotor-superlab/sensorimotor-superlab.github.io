@@ -1,0 +1,69 @@
+---
+layout: post
+title:  "Reading List 357"
+date:   2026-12-04 00:00:00
+categories: readinglist
+---
+
+---
+
+
+Trainees and PIs from the Sensorimotor Superlab at Western University contribute to this reading list. Here are the articles that have interested us this week.  
+
+Enjoy!  
+
+---the superlab
+
+---
+
+### 1
+**A Data‐Driven Method to Map the Functional Organisation of Human Brain White Matter**  
+Sun Y. et al. (2026)  
+[Human Brain Mapping 47](https://doi.org/10.1002/hbm.70697)
+
+### 2
+**How humans learn the energetic costs of new environments to guide walking decisions**  
+da Eira Silva V., Selinger J. C., Donelan J. M., Marigold D. S. (2026)  
+[bioRxiv:2026.11.30.770310](https://doi.org/10.64898/2026.11.30.770310)
+
+### 3
+**Neuronal control of learned behavioral sequencing**  
+Lopez-Fernandez G. et al. (2026)  
+[bioRxiv:2026.11.27.769643](https://doi.org/10.64898/2026.11.27.769643)
+
+### 4
+**Curriculum unlearning in humans and neural networks**  
+Rubruck J., Zhang A., Saxe A., Summerfield C. (2026)  
+[arXiv:2611.04565](https://doi.org/10.48550/arxiv.2611.04565)
+
+### 5
+**Engram neurons retain a causal role in memory retrieval for up to one year**  
+Rashid A. J., Golbabaei A., Josselyn S., Frankland P. (2026)  
+[bioRxiv:2026.11.27.769755](https://doi.org/10.64898/2026.11.27.769755)
+
+### 6
+**MyoGen: unified biophysical modeling of human neuromotor activity and resulting signals**  
+Sîmpetru R. C. et al. (2026)  
+[Nature Communications 17](https://doi.org/10.1038/s41467-026-79273-3)
+
+### 7
+**Peripheral mechanoreceptor plasticity and spinal tactile integration converge to control dexterous movements**  
+Paixão S., Gaitanos L., Loschek L., Klein R. (2026)  
+[Cell Reports 45:118299](https://doi.org/10.1016/j.celrep.2026.118299)
+
+### 8
+**Tuning curves as random projections**  
+Yan X., Hennig J. A., Sheth S. A., Hayden B. Y. (2026)  
+[Neuron](https://doi.org/10.1016/j.neuron.2026.10.029)
+
+### 9
+**Normative and neural network models of multisensory integration**  
+Ghosh M., Butler J. S. (2026)  
+[arXiv:2611.32829](https://doi.org/10.48550/arxiv.2611.32829)
+
+## Archive
+You can look at an archive of our previous posts here: [https://superlab.ca](https://superlab.ca)
+
+
+## Disclaimer
+Articles appear on this list because they caught our eye, but their appearance here is not necessarily an endorsement of the work. We hope that you find something on this list you might not otherwise have come across---but, as always, please read with a critical eye.
