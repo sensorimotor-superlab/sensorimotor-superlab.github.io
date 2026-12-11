@@ -1,0 +1,70 @@
+---
+layout: post
+title:  "Reading List 358"
+date:   2026-12-11 00:00:00
+categories: readinglist
+---
+
+---
+
+
+Trainees and PIs from the Sensorimotor Superlab at Western University contribute to this reading list. Here are the articles that have interested us this week.  
+
+Enjoy!  
+
+---the superlab
+
+---
+
+### 1
+**Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex**  
+Hong T., Stauffer W. R. (2026)  
+[Science 394:1226-1231](https://doi.org/10.1126/science.aeh5125)
+
+### 2
+**Facilitation of the corticospinal tract via low-frequency deep brain stimulation improves hand function in monkeys with hemiparesis**  
+Damiani A. et al. (2026)  
+[bioRxiv:2026.11.06.764958](https://doi.org/10.64898/2026.11.06.764958)
+
+### 3
+**Automated kinematic scoring of tool-use pantomime gestures in limb apraxia**  
+Mulla D. M., Buxbaum L. J., Wong A. L., Michaels J. A. (2026)  
+[medRxiv:2026.12.01.26369437](https://doi.org/10.64898/2026.12.01.26369437)
+
+### 4
+**Hebbian self-organization of monosynaptic reflexes in a biologically realistic multiarticular limb**  
+Realmuto J., Nozari E., Loeb G. E. (2026)  
+[arXiv:2611.23441](https://doi.org/10.48550/arxiv.2611.23441)
+
+### 5
+**Planning While Moving: When Two Hands Are Better Than One**  
+Danion F. R., Coudiere A., Leblan-Falzone H., Toussaint L., Bernier P. M. (2026)  
+[eneuro 13:ENEURO.0255-26.2026](https://doi.org/10.1523/eneuro.0255-26.2026)
+
+### 6
+**Human learning of noninvasive brain–computer interfaces via manifold geometry**  
+Busch E. L., Fincke E. C., Lajoie G., Krishnaswamy S., Turk-Browne N. B. (2026)  
+[Nature Neuroscience 29:2429-2437](https://doi.org/10.1038/s41593-026-02311-2)
+
+### 7
+**The cost of efficiency in flexible neural representations**  
+Dang W., Chen P., Constantinidis C. (2026)  
+[Nature Communications](https://doi.org/10.1038/s41467-026-80079-6)
+
+### 8
+**Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds**  
+Gajic NAC, Pellegrino A (2026)  
+[40th Annual Conference on Neural Information Processing Systems](https://openreview.net/forum?id=evbVz4WWXN)
+
+## Superlab Papers
+<br>
+**Sensory cortex participation in human motor learning and memory**  
+Ostry D. J., Gribble P. L. (2026)  
+[Trends in Neurosciences](https://doi.org/10.1016/j.tins.2026.11.003)
+
+## Archive
+You can look at an archive of our previous posts here: [https://superlab.ca](https://superlab.ca)
+
+
+## Disclaimer
+Articles appear on this list because they caught our eye, but their appearance here is not necessarily an endorsement of the work. We hope that you find something on this list you might not otherwise have come across---but, as always, please read with a critical eye.
