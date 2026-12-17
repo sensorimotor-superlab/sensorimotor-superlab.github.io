@@ -1,0 +1,77 @@
+---
+layout: post
+title:  "Reading List 359"
+date:   2026-12-18 00:00:00
+categories: readinglist
+---
+
+---
+
+
+Trainees and PIs from the Sensorimotor Superlab at Western University contribute to this reading list. Here are the articles that have interested us this week.  
+
+Enjoy!  
+
+---the superlab
+
+---
+
+### 1
+**Progress and prospects in human connectomics**  
+Fornito A., Breakspear M., van den Heuvel M. P. (2026)  
+[Science Advances 12](https://doi.org/10.1126/sciadv.aei8980)
+
+### 2
+**Magnitude Distance: A Geometric Measure of Dataset Similarity**  
+Torkamani S., Gouk H., Sarkar R. (2026)  
+[arXiv:2602.08859](https://doi.org/10.48550/arxiv.2602.08859)
+
+### 3
+**Coordination of spike timing among the neurons of the cerebellum**  
+Fakharian M. A., Taeckens E. A., Vasserman A. N., Shoup A. M., Shadmehr R. (2026)  
+[Nature Neuroscience](https://doi.org/10.1038/s41593-026-02521-8)
+
+### 4
+**Projection-defined modules reveal mouse motor cortex architecture**  
+Falasconi A. et al. (2026)  
+[Cell 189:8215-8231.e7](https://doi.org/10.1016/j.cell.2026.08.046)
+
+### 5
+**Abstract representations emerge in human hippocampal neurons during inference**  
+Courellis H. S. et al. (2024)  
+[Nature 632:841-849](https://doi.org/10.1038/s41586-024-07799-x)
+
+### 6
+**Deciding while walking - extended action-planning horizon in premotor cortex for remote targets**  
+Lacal I. et al. (2026)  
+[bioRxiv:2026.12.10.772905](https://doi.org/10.64898/2026.12.10.772905)
+
+### 7
+**Cerebellar shaping of motor cortical preparatory states underlies predictive control of movement**  
+Sinha N. et al. (2026)  
+[bioRxiv:2026.12.10.772963](https://doi.org/10.64898/2026.12.10.772963)
+
+### 8
+**Meta–decision-making in hierarchical planning**  
+Teng T., Dayan P. (2026)  
+[Science 394:1259-1264](https://doi.org/10.1126/science.aeg1460)
+
+### 9
+**The Picasso principle for AI-assisted science**  
+Quake S. R. (2026)  
+[Cell 189:7965-7966](https://doi.org/10.1016/j.cell.2026.10.030)
+
+## Superlab Papers
+<br>
+**Online planning reshapes preparation and initiation in the primate motor circuit**  
+Kashefi M. et al. (2026)  
+[bioRxiv:2026.12.10.772946](https://doi.org/10.64898/2026.12.10.772946)
+
+
+
+## Archive
+You can look at an archive of our previous posts here: [https://superlab.ca](https://superlab.ca)
+
+
+## Disclaimer
+Articles appear on this list because they caught our eye, but their appearance here is not necessarily an endorsement of the work. We hope that you find something on this list you might not otherwise have come across---but, as always, please read with a critical eye.

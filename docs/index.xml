@@ -10,7 +10,97 @@
 <atom:link href="https://superlab.ca/index.xml" rel="self" type="application/rss+xml"/>
 <description>Sensorimotor Superlab Reading List</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Fri, 11 Dec 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Reading List 359</title>
+  <link>https://superlab.ca/posts/2026-12-18-list359.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<hr>
+<p>Trainees and PIs from the Sensorimotor Superlab at Western University contribute to this reading list. Here are the articles that have interested us this week.</p>
+<p>Enjoy!</p>
+<p>—the superlab</p>
+<hr>
+<section id="section" class="level3">
+<h3 class="anchored" data-anchor-id="section">1</h3>
+<p><strong>Progress and prospects in human connectomics</strong><br>
+Fornito A., Breakspear M., van den Heuvel M. P. (2026)<br>
+<a href="https://doi.org/10.1126/sciadv.aei8980">Science Advances 12</a></p>
+</section>
+<section id="section-1" class="level3">
+<h3 class="anchored" data-anchor-id="section-1">2</h3>
+<p><strong>Magnitude Distance: A Geometric Measure of Dataset Similarity</strong><br>
+Torkamani S., Gouk H., Sarkar R. (2026)<br>
+<a href="https://doi.org/10.48550/arxiv.2602.08859">arXiv:2602.08859</a></p>
+</section>
+<section id="section-2" class="level3">
+<h3 class="anchored" data-anchor-id="section-2">3</h3>
+<p><strong>Coordination of spike timing among the neurons of the cerebellum</strong><br>
+Fakharian M. A., Taeckens E. A., Vasserman A. N., Shoup A. M., Shadmehr R. (2026)<br>
+<a href="https://doi.org/10.1038/s41593-026-02521-8">Nature Neuroscience</a></p>
+</section>
+<section id="section-3" class="level3">
+<h3 class="anchored" data-anchor-id="section-3">4</h3>
+<p><strong>Projection-defined modules reveal mouse motor cortex architecture</strong><br>
+Falasconi A. et al.&nbsp;(2026)<br>
+<a href="https://doi.org/10.1016/j.cell.2026.08.046">Cell 189:8215-8231.e7</a></p>
+</section>
+<section id="section-4" class="level3">
+<h3 class="anchored" data-anchor-id="section-4">5</h3>
+<p><strong>Abstract representations emerge in human hippocampal neurons during inference</strong><br>
+Courellis H. S. et al.&nbsp;(2024)<br>
+<a href="https://doi.org/10.1038/s41586-024-07799-x">Nature 632:841-849</a></p>
+</section>
+<section id="section-5" class="level3">
+<h3 class="anchored" data-anchor-id="section-5">6</h3>
+<p><strong>Deciding while walking - extended action-planning horizon in premotor cortex for remote targets</strong><br>
+Lacal I. et al.&nbsp;(2026)<br>
+<a href="https://doi.org/10.64898/2026.12.10.772905">bioRxiv:2026.12.10.772905</a></p>
+</section>
+<section id="section-6" class="level3">
+<h3 class="anchored" data-anchor-id="section-6">7</h3>
+<p><strong>Cerebellar shaping of motor cortical preparatory states underlies predictive control of movement</strong><br>
+Sinha N. et al.&nbsp;(2026)<br>
+<a href="https://doi.org/10.64898/2026.12.10.772963">bioRxiv:2026.12.10.772963</a></p>
+</section>
+<section id="section-7" class="level3">
+<h3 class="anchored" data-anchor-id="section-7">8</h3>
+<p><strong>Meta–decision-making in hierarchical planning</strong><br>
+Teng T., Dayan P. (2026)<br>
+<a href="https://doi.org/10.1126/science.aeg1460">Science 394:1259-1264</a></p>
+</section>
+<section id="section-8" class="level3">
+<h3 class="anchored" data-anchor-id="section-8">9</h3>
+<p><strong>The Picasso principle for AI-assisted science</strong><br>
+Quake S. R. (2026)<br>
+<a href="https://doi.org/10.1016/j.cell.2026.10.030">Cell 189:7965-7966</a></p>
+</section>
+<section id="superlab-papers" class="level2">
+<h2 class="anchored" data-anchor-id="superlab-papers">Superlab Papers</h2>
+<p><br> <strong>Online planning reshapes preparation and initiation in the primate motor circuit</strong><br>
+Kashefi M. et al.&nbsp;(2026)<br>
+<a href="https://doi.org/10.64898/2026.12.10.772946">bioRxiv:2026.12.10.772946</a></p>
+</section>
+<section id="archive" class="level2">
+<h2 class="anchored" data-anchor-id="archive">Archive</h2>
+<p>You can look at an archive of our previous posts here: <a href="https://superlab.ca">https://superlab.ca</a></p>
+</section>
+<section id="disclaimer" class="level2">
+<h2 class="anchored" data-anchor-id="disclaimer">Disclaimer</h2>
+<p>Articles appear on this list because they caught our eye, but their appearance here is not necessarily an endorsement of the work. We hope that you find something on this list you might not otherwise have come across—but, as always, please read with a critical eye.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>readinglist</category>
+  <guid>https://superlab.ca/posts/2026-12-18-list359.html</guid>
+  <pubDate>Fri, 18 Dec 2026 05:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Reading List 358</title>
   <link>https://superlab.ca/posts/2026-12-11-list358.html</link>
@@ -1762,72 +1852,6 @@ Yan X. et al.&nbsp;(2026)<br>
   <category>readinglist</category>
   <guid>https://superlab.ca/posts/2026-07-03-list340.html</guid>
   <pubDate>Fri, 03 Jul 2026 04:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Reading List 339</title>
-  <link>https://superlab.ca/posts/2026-06-26-list339.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<hr>
-<p>Trainees and PIs from the Sensorimotor Superlab at Western University contribute to this reading list. Here are the articles that have interested us this week.</p>
-<p>Enjoy!</p>
-<p>—the superlab</p>
-<hr>
-<section id="section" class="level3">
-<h3 class="anchored" data-anchor-id="section">1</h3>
-<p><strong>Learning shapes neural geometry in the primate prefrontal cortex</strong><br>
-Wójcik M. J. et al.&nbsp;(2026)<br>
-<a href="https://doi.org/10.1038/s41593-026-02333-w">Nature Neuroscience</a></p>
-</section>
-<section id="section-1" class="level3">
-<h3 class="anchored" data-anchor-id="section-1">2</h3>
-<p><strong>Parallel processing of orthogonal manifolds enables zero-shot composition in recurrent networks</strong><br>
-Osako Y., Arango A., Asabuki T. (2026)<br>
-<a href="https://doi.org/10.64898/2026.06.14.732142">bioRxiv:2026.06.14.732142</a></p>
-</section>
-<section id="section-2" class="level3">
-<h3 class="anchored" data-anchor-id="section-2">3</h3>
-<p><strong>Prefrontal mechanisms of goal progress inference and monitoring in macaque monkeys</strong><br>
-Xu X. et al.&nbsp;(2026)<br>
-<a href="https://doi.org/10.64898/2026.05.19.726190">bioRxiv:2026.05.19.726190</a></p>
-</section>
-<section id="section-3" class="level3">
-<h3 class="anchored" data-anchor-id="section-3">4</h3>
-<p><strong>Mammalian Brains Seen through the Lens of Evolution</strong><br>
-Sherman S. M., Usrey W. M. (2026)<br>
-<a href="https://doi.org/10.1523/jneurosci.0217-26.2026">The Journal of Neuroscience 46:e0217262026</a></p>
-</section>
-<section id="section-4" class="level3">
-<h3 class="anchored" data-anchor-id="section-4">5</h3>
-<p><strong>Cerebellar output shapes cortical preparatory activity during motor adaptation</strong><br>
-Israely S. et al.&nbsp;(2025)<br>
-<a href="https://doi.org/10.1038/s41467-025-57832-4">Nature Communications 16</a></p>
-</section>
-<section id="section-5" class="level3">
-<h3 class="anchored" data-anchor-id="section-5">6</h3>
-<p><strong>Mechanisms of premotor-motor cortex interactions during movement initiation</strong><br>
-Alyahyay M. et al.&nbsp;(2026)<br>
-<a href="https://doi.org/10.1016/j.celrep.2026.117542">Cell Reports 45:117542</a></p>
-</section>
-<section id="archive" class="level2">
-<h2 class="anchored" data-anchor-id="archive">Archive</h2>
-<p>You can look at an archive of our previous posts here: <a href="https://superlab.ca">https://superlab.ca</a></p>
-</section>
-<section id="disclaimer" class="level2">
-<h2 class="anchored" data-anchor-id="disclaimer">Disclaimer</h2>
-<p>Articles appear on this list because they caught our eye, but their appearance here is not necessarily an endorsement of the work. We hope that you find something on this list you might not otherwise have come across—but, as always, please read with a critical eye.</p>
-
-
-</section>
-
- ]]></description>
-  <category>readinglist</category>
-  <guid>https://superlab.ca/posts/2026-06-26-list339.html</guid>
-  <pubDate>Fri, 26 Jun 2026 04:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
